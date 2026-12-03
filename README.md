@@ -20,4 +20,4 @@ Site estático em HTML, CSS e JavaScript, pronto para publicar no GitHub Pages. 
 ## Dados e privacidade
 As alterações ficam em localStorage neste navegador e dispositivo; GitHub Pages não oferece sincronização entre dispositivos. Perfis são locais, sem autenticação ou senha online. Exporte JSON periodicamente para manter uma cópia. Os registros importados substituem os atuais após confirmação.
 
-A planilha original indicava 451:31 horas, 18 jogos, 14 concluídos, 3 dropados, 10 platinados e média 66. Horas e médias no painel são recalculadas a partir dos dados individuais.
+A planilha original indicava 451:31 horas, 18 jogos, 14 concluídos, 3 dropados, 11 masterizados e média 66. Horas e médias no painel são recalculadas a partir dos dados individuais.
